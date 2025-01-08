@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion'
 import { Button } from '@/components/shared/button'
-import styles from './index.module.css'
+import styles from './styles.module.css'
 
 export function Hero() {
   return (

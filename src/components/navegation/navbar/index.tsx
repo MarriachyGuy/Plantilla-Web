@@ -5,7 +5,7 @@ import Link from 'next/link'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Button } from '@/components/shared//button'
 import { ChevronDown, Menu, X } from 'lucide-react'
-import styles from './index.module.css'
+import styles from './styles.module.css'
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
@@ -35,7 +35,7 @@ export function Navbar() {
           >
             <Link href="/" className={styles.logo}>
               <img
-                src="/sipro-logo.svg"
+                src="/sti-logo.svg"
                 alt="STI S.A.C"
                 className={styles.logoImage}
               />
