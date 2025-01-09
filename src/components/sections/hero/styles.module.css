@@ -44,8 +44,15 @@
   
   .statCard {
     @apply bg-gray-50 rounded p-4;
+     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra inicial */
+  transition: transform 0.4s ease, box-shadow 0.4s ease, background 0.4s ease;
   }
+  .statCard:hover {
+  transform: translateY(-5px); 
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2); 
+  background: #ffffff; 
   
+}
   .statTitle {
     @apply text-sm font-medium text-gray-900;
   }
@@ -57,5 +64,12 @@
   .statTrend {
     @apply text-xs text-green-500;
   }
-  
+    .botonInformacion {
+    background-color: rgb(20, 66, 203);
+    border-radius: 10;
+    position: relative;
+    right: 40px;
+    color : white;
+    font-size: 18px;
+  }
   

@@ -1,7 +1,7 @@
 'use client'
-
 import { motion } from 'framer-motion'
-import { Button } from '@/components/shared/button'
+import { Button } from '@nextui-org/react'
+import CountUp from "react-countup";
 import styles from './styles.module.css'
 
 export function Hero() {
@@ -27,7 +27,7 @@ export function Hero() {
               La solución integral y personalizable para la gestión de producción, calidad y trazabilidad
             </p>
             <div className={styles.cta}>
-              <Button variant="primary" size="lg">
+              <Button className={styles.botonInformacion}   variant="solid" size="lg">
                 Solicitar Información
               </Button>
             </div>
@@ -42,12 +42,12 @@ export function Hero() {
             <div className={styles.stats}>
               <div className={styles.statCard}>
                 <h3 className={styles.statTitle}>Cantidad de Producciones</h3>
-                <p className={styles.statValue}>1254</p>
+                <p className={styles.statValue}> <CountUp end={1254} duration={2} /></p>
                 <span className={styles.statTrend}>+5.7% mes anterior</span>
               </div>
               <div className={styles.statCard}>
                 <h3 className={styles.statTitle}>Producciones Observadas</h3>
-                <p className={styles.statValue}>976</p>
+                <p className={styles.statValue}><CountUp end={976} duration={2} /></p>
                 <span className={styles.statTrend}>+3.4% mes anterior</span>
               </div>
             </div>
