@@ -1,55 +1,10 @@
 'use client';
 import { motion } from 'framer-motion';
-import { Card, CardHeader, CardBody, Image } from '@nextui-org/react';
-import { Swiper, SwiperSlide } from 'swiper/react';
-import { Navigation, Pagination, Autoplay } from 'swiper/modules';
-import 'swiper/css'; // Importa los estilos necesarios para Swiper
-import 'swiper/css/navigation';
-import 'swiper/css/pagination';
+import CardHome from './cards/CardHome';
+
 
 // Importa imágenes directamente
-import desarrollo1 from '../../assets/img/SliderCard/desarrollo1.webp';
-import desarrollo2 from '../../assets/img/SliderCard/desarrollo2.webp';
-import desarrollo3 from '../../assets/img/SliderCard/desarrollo3.webp';
-import desarrollo4 from '../../assets/img/SliderCard/desarrollo4.webp';
 
-// Listas de imágenes separadas
-const SliderImg1 = [desarrollo1, desarrollo2, desarrollo3, desarrollo4];
-const SliderImg2 = [desarrollo1, desarrollo3];
-
-// Lista de características con datos e imágenes
-const features = [
-  {
-    title: 'Registro Integral',
-    description: 'Registra materias primas, proveedores, productos terminados y ventas en un solo lugar.',
-    images: SliderImg1,
-  },
-  {
-    title: 'Personalización a Medida',
-    description: 'Adaptamos STI a las necesidades específicas de tu planta.',
-    images: SliderImg2,
-  },
-  {
-    title: 'Aplicativo Móvil',
-    description: 'Controla tu producción y visualiza indicadores fácilmente desde tu móvil.',
-    images: SliderImg1,
-  },
-  {
-    title: 'Control de calidad',
-    description: 'Herramientas integradas para asegurar la calidad en cada etapa del proceso.',
-    images: SliderImg2,
-  },
-  {
-    title: 'Indicadores de Desempeño',
-    description: 'Monitorea indicadores clave como la merma y eficiencia de producción en tiempo real.',
-    images: SliderImg1,
-  },
-  {
-    title: 'Seguridad y trazabilidad',
-    description: 'Registra y sigue cada lote desde la materia prima hasta el producto final.',
-    images: SliderImg2,
-  },
-];
 
 export function Features() {
   return (
@@ -86,45 +41,9 @@ export function Features() {
         </motion.p>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.5rem' }}>
-          {features.map((feature, index) => (
-            <motion.div
-              key={feature.title}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: 0.1 * index }}
-            >
-              <Card className="py-4">
-                <CardBody className="overflow-visible py-2">
-                  <Swiper
-                    spaceBetween={10}
-                    slidesPerView={1} // Mostrar solo una imagen por slide
-                    loop={true}
-                    autoplay={{ delay: 2500, disableOnInteraction: false }}
-                    pagination={{ clickable: true }}
-                    navigation={true}
-                    modules={[Navigation, Pagination, Autoplay]}
-                  >
-                    {feature.images.map((image, imgIndex) => (
-                      <SwiperSlide key={imgIndex}>
-                        <Image
-                          src={image.src}
-                          alt={`Imagen de ${feature.title} ${imgIndex + 1}`}
-                          className="object-cover rounded-xl"
-                          width={270}
-                          height={150}
-                        />
-                      </SwiperSlide>
-                    ))}
-                  </Swiper>
-                </CardBody>
-                <CardHeader className="pb-0 pt-2 px-4 flex-col items-start">
-                  <p className="text-tiny uppercase font-bold">{feature.title}</p>
-                  <small className="text-default-500">{feature.description}</small>
-                </CardHeader>
-              </Card>
-            </motion.div>
-          ))}
+         
+            <CardHome/>
+          
         </div>
 
         <div style={{ textAlign: 'center', marginTop: '2rem' }}>

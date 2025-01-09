@@ -1,0 +1,25 @@
+.contenedor_cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5.5rem;
+    justify-content: center; /* Centra las tarjetas horizontalmente */
+    align-items: center; 
+    margin: 0 auto; 
+  }
+.card {
+    padding-top:1rem;
+    padding-bottom: 1rem;
+    background-color: aquamarine;
+    border-radius: 10;
+    width: 300px;
+   
+}
+.cardbody{
+    padding: 16px;
+    overflow: hidden;
+    padding-top:0.5rem;
+    padding-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
