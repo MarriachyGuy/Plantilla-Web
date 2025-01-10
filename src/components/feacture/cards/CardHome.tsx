@@ -13,7 +13,8 @@ import styles from './index.module.css';
 
 // Componente reutilizable para cada tarjeta
 const SliderCard = ({ title, description, images }: { title: string, description: string, images: string[] }) => (
-    <Card className={`${styles.card} bg-white shadow-lg rounded-xl overflow-hidden`}>
+    
+    <Card className={styles.card}>
         <CardBody className={styles.cardbody}>
             <Swiper
                 spaceBetween={20}
@@ -24,19 +25,19 @@ const SliderCard = ({ title, description, images }: { title: string, description
                 modules={[Autoplay]}
             >
                 {images.map((image, index) => (
-                    <SwiperSlide key={index} className="flex justify-center w-[400px]">
-                        <Image
-                            src={image}
-                            alt={`Slide ${index + 1}`}
-                            className="object-cover rounded-xl w-[380px] h-48"
-                        />
-                    </SwiperSlide>
+                    <SwiperSlide key={index} className={styles.cardslider}> {/* Cambia a w-[800px] */}
+                    <Image
+                        src={image}
+                        alt={`Slide ${index + 1}`}
+                        className={styles.cardImagen}
+                    />
+                </SwiperSlide>
                 ))}
             </Swiper>
         </CardBody>
-        <CardHeader className="py-4 px-6 bg-gray-100 rounded-b-xl flex flex-col h-[200px] items-center justify-center text-center">
-            <h4 className="font-bold text-lg text-gray-800 mb-2">{title}</h4>
-            <p className="text-gray-600">{description}</p>
+        <CardHeader className={styles.cardheader}>
+            <h4 className={styles.cardTitulo}>{title}</h4>
+            <p className={styles.cardTexto}>{description}</p>
         </CardHeader>
     </Card>
 );
@@ -59,6 +60,7 @@ const CardHome = () => {
             description: 'Obtén reportes detallados para tomar decisiones informadas.',
             images: [desarrollo3.src, desarrollo2.src, desarrollo1.src, desarrollo4.src],
         },
+        
     ];
 
     return (

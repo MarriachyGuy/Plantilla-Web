@@ -1,0 +1,46 @@
+
+.tab-button.active {
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    background-color: #022D5E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.tab-button.active div{
+    height: 100px;
+    padding-top: 20px;
+    display: block;
+}
+#tab1.tab-content.active{
+    margin-top: 23px;
+}
+.tab-content.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1500px;
+    height: 400px;
+    background-color: #022D5E;
+}
+.tab-content .content-center {
+    text-align: center;
+    height: 400px;
+    width: 1300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 70px;
+    overflow: hidden;
+}
+.tab-content h2 {
+    font-size: 25px;
+    margin: 0;
+    color: #EAEDEC;
+}
+
+.tab-button.active .tap-info h3 {
+    color: #EAEDEC; 
+}

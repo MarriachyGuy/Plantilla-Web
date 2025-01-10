@@ -1,7 +1,7 @@
 'use client';
 import { motion } from 'framer-motion';
 import CardHome from './cards/CardHome';
-
+import TabsValores from '../Home/TabsValores/Index';
 
 // Importa imágenes directamente
 
@@ -41,9 +41,12 @@ export function Features() {
         </motion.p>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.5rem' }}>
-         
-            <CardHome/>
-          
+
+          <CardHome />
+
+        </div>
+        <div>
+          <TabsValores />
         </div>
 
         <div style={{ textAlign: 'center', marginTop: '2rem' }}>
@@ -59,7 +62,7 @@ export function Features() {
                 fontSize: '1rem',
                 fontWeight: 'bold',
                 color: '#fff',
-                background: '#0070f3',
+                background: '#00a7e1',
                 border: 'none',
                 borderRadius: '8px',
                 cursor: 'pointer',

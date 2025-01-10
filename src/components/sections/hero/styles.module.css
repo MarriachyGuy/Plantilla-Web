@@ -65,10 +65,9 @@
     @apply text-xs text-green-500;
   }
     .botonInformacion {
-    background-color: rgb(20, 66, 203);
+    background-color:rgb(0 167 225 / var(--tw-text-opacity, 1));
     border-radius: 10;
     position: relative;
-    right: 40px;
     color : white;
     font-size: 18px;
   }

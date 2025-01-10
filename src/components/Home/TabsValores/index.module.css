@@ -1,0 +1,119 @@
+.navegador_tablas{
+    padding-top: 40px;
+    height: 600px;
+    align-items: center;
+    justify-content: center;
+}
+.tabs {
+    display: flex;
+    height: 150px;
+    width: 900px;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+   
+    border-color:#0479a0 ;
+    background-color: rgb(233, 233, 233);
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    border-style: solid;
+}
+.tabs_div{
+    width: 70%;
+    display: flex;
+    height: 150px;
+}
+.tabs_button_inside {
+    border-style: solid;
+    border-width:2px;
+    flex: 1;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    color: rgb(0, 0, 0);
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.8s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.tab-button {
+    color: rgb(0, 0, 0);
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.8s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.tab-button div{
+    height: 100px;
+    padding-top: 20px;
+    display: block;
+}
+.tab-button img {
+    width: 30px;
+    height: 32px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+.tab-button.active {
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    background-color: #00A7E1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.tab-button.active div{
+    height: 100px;
+    padding-top: 20px;
+    display: block;
+}
+#tab1.tab-content.active{
+    margin-top: 23px;
+}
+.tab-button_h3{
+    font-size: 20px;
+}
+.tab-content {
+    display: none;
+    width: 1500px;
+    height: 400px;
+    background-color: #00A7E1;
+    
+}
+.tab-content.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1500px;
+    height: 400px;
+    background-color: #00A7E1;
+}
+.tab-content .content-center {
+    text-align: center;
+    height: 400px;
+    width: 1300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 70px;
+    overflow: hidden;
+}
+.tab-content h2 {
+    font-size: 25px;
+    margin: 0;
+    color: #EAEDEC;
+}
+.content-center_texto{
+    font-size: 25px;
+    color: #EAEDEC;
+}
+.tab-button.active .tap-info h3 {
+    color: #EAEDEC; 
+}
