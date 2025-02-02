@@ -1,0 +1,21 @@
+.contenedorpresentacion {
+    overflow: hidden;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    
+
+}
+
+.contenedorslider {
+    width: 25vw;
+    
+}
+.swiperImage {
+    width: 100%;
+    height: 500px; 
+    object-fit: cover; 
+  }
+  

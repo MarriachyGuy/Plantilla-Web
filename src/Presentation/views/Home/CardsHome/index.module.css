@@ -1,7 +1,7 @@
 .contenedor_cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 5.5rem;
+    gap: 1.5rem;
     justify-content: center; /* Centra las tarjetas horizontalmente */
     align-items: center; 
     margin: 0 auto; 
@@ -49,7 +49,7 @@
     flex-direction: column;
     height: 200px;
     align-items: center;
-    justify-content: center;
+    
     text-align: center;
 }
 .cardTitulo{
@@ -58,6 +58,11 @@
     line-height: 28px;
     color: #828282;
     margin-bottom: 8px;
+    height: 50px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 .cardTexto{
     color: rgb(75, 85, 99);

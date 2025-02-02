@@ -1,0 +1,82 @@
+.PresentacionEmpresa {
+    position: relative;
+    display: flex;
+    padding: 0% 14%;
+    height: 700px;
+    background-image: url("../../../../assets/img/Home/SeccionInicio/Fondo_Hero.webp");
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+    margin-top: 1%;
+    
+}
+
+.PresentacionEmpresa::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: -1;
+    opacity: 1.5;
+}
+
+.Contenedor1 {
+    width: 60%;
+    height: 100%;
+    display: flex;
+    
+    justify-content: center;
+    flex-direction: column;
+}
+.Contenedor1 > *:not(:first-child){
+    margin-bottom: 1rem;
+}
+.h1Contenedor1 {
+    font-size: 50px;
+    color: aliceblue;
+    line-height:normal;
+    margin-bottom: 20px;
+}
+.h2Contenedor1{
+    font-size: 20px;
+    color: aliceblue;
+}
+.ListaBeneficios{
+    font-size: 18px;
+    color: aliceblue;
+}
+.ListaBeneficios li {
+    position: relative;
+    padding-left: 20px; 
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.3s ease; 
+  }
+  
+  .ListaBeneficios li::before {
+    content: ">"; 
+    position: absolute;
+    left: 0;
+    color: #333; 
+    transition: color 0.3s ease; 
+  }
+  
+  .ListaBeneficios li:hover {
+    color: #007BFF; 
+    transform: translateX(5px); 
+  }
+  
+  .ListaBeneficios li:hover::before {
+    color: #007BFF;
+  }
+.Contenedor2 {
+    width: 40%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}

@@ -1,0 +1,86 @@
+.hero {
+  @apply relative pt-32 pb-24;
+  background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente para superposición */
+}
+
+.hero::before {
+  content: "";
+  @apply absolute inset-0 bg-cover bg-center;
+  background-image: url("../../../../assets/img/Home/SeccionInicio/Fondo_Hero.webp");
+  z-index: -1; /* Envía la imagen detrás del contenido */
+  opacity: 0.5; /* Controla la opacidad de la imagen */
+}
+
+  .container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .content {
+    @apply lg:grid lg:grid-cols-12 lg:gap-8;
+  }
+  
+  .textContent {
+    @apply sm:text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-left;
+  }
+  
+  .title {
+    @apply text-4xl tracking-tight font-extrabold sm:text-5xl xl:text-6xl;
+  }
+  
+  .titleLine {
+    @apply block text-teal-300;
+    display: inline-block
+  }
+  
+  .titleHighlight {
+    @apply block text-[#00A7E1] mt-1;
+  }
+  
+  .description {
+    @apply mt-3 text-base text-white sm:mt-5 sm:text-xl lg:text-lg xl:text-xl;
+  }
+  
+  .cta {
+    @apply mt-8 sm:max-w-lg sm:mx-auto sm:text-center lg:text-left;
+  }
+  
+  .statsContainer {
+    @apply mt-12 relative sm:max-w-lg sm:mx-auto lg:mt-0 lg:max-w-none lg:mx-0 lg:col-span-6 lg:flex lg:items-center;
+  }
+  
+  .stats {
+    @apply grid grid-cols-2 gap-4 p-4 bg-white rounded-lg shadow-lg;
+  }
+  
+  .statCard {
+    @apply bg-gray-50 rounded p-4;
+     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra inicial */
+  transition: transform 0.4s ease, box-shadow 0.4s ease, background 0.4s ease;
+  }
+  .statCard:hover {
+  transform: translateY(-5px); 
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2); 
+  background: #ffffff; 
+  
+}
+  .statTitle {
+    @apply text-sm font-medium text-gray-900;
+  }
+  
+  .statValue {
+    @apply mt-1 text-2xl font-semibold text-[#00A7E1];
+  }
+  
+  .statTrend {
+    @apply text-xs text-green-500;
+  }
+    .botonInformacion {
+    background-color:rgb(0 167 225 / var(--tw-text-opacity, 1));
+    
+    border-radius: 10;
+    position: relative;
+    right: 40px;
+    color : white;
+    font-size: 18px;
+  }
+  

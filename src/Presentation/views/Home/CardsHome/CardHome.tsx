@@ -1,8 +1,8 @@
 import React from 'react';
-import desarrollo1 from '../../../assets/img/SliderCard/desarrollo1.webp';
-import desarrollo2 from '../../../assets/img/SliderCard/desarrollo2.webp';
-import desarrollo3 from '../../../assets/img/SliderCard/desarrollo3.webp';
-import desarrollo4 from '../../../assets/img/SliderCard/desarrollo4.webp';
+import desarrollo1 from '../../../../assets/img/SliderCard/desarrollo1.webp';
+import desarrollo2 from '../../../../assets/img/SliderCard/desarrollo2.webp';
+import desarrollo3 from '../../../../assets/img/SliderCard/desarrollo3.webp';
+import desarrollo4 from '../../../../assets/img/SliderCard/desarrollo4.webp';
 import { Card, CardHeader, CardBody, Image } from '@nextui-org/react';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay } from 'swiper/modules';
@@ -60,6 +60,7 @@ const CardHome = () => {
             description: 'Obtén reportes detallados para tomar decisiones informadas.',
             images: [desarrollo3.src, desarrollo2.src, desarrollo1.src, desarrollo4.src],
         },
+        
         
     ];
 
