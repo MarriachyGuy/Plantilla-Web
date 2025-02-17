@@ -4,6 +4,9 @@ import Style from './styles.module.css'
 const PresentacionEmpresa = () => {
   return (
     <div className={Style.PresentacionEmpresa}>
+      <div className={Style.Contenedor2}>
+        <SliderCubo />
+      </div>
       <div className={Style.Contenedor1}>
         
         <h1 className={Style.h1Contenedor1}> En Soluciones Tecnologicas Integrales</h1>
@@ -19,9 +22,7 @@ const PresentacionEmpresa = () => {
           </ul>
         </div>
       </div>
-      <div className={Style.Contenedor2}>
-        <SliderCubo />
-      </div>
+      
     </div>
   )
 }

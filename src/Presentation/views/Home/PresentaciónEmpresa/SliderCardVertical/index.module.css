@@ -1,0 +1,106 @@
+.ContenedorPrincipal {
+    height: 700px;
+    position: relative;
+    transition: .4s ease-out;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    overflow: hidden;
+    display: flex;
+}
+.ContenedorPrincipal::before{
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.Contenedor {
+    width: 70%;
+    height: 100%;
+    padding: 0px 52px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.TextoPrincipal{
+    font-size: 44px;
+    width: 40ch;
+    color: antiquewhite;
+    font-family: monospace;
+    text-wrap:nowrap;
+    overflow: hidden;
+    animation: typing 3s steps(20) infinite alternate-reverse;
+}
+@keyframes typing{
+    from{
+        width: 0ch;
+    }
+}
+.Subtextoprincipal{
+    font-size: 20px;
+    color: antiquewhite;
+    width: 700px;
+    margin-top: 25px;
+    margin-bottom: 45px;
+}
+
+
+.SliderNav {
+    position: relative;
+    display: flex;
+}
+
+.SliderNavLista {
+    position: relative;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin-right: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    transition: transform 0.3s ease-out;
+}
+
+.SliderNavLista:hover {
+    transform: scale(1.1);
+}
+
+.bigImg.active {
+    transform: scale(1) rotate(0deg);
+}
+
+.linea_sepadora {
+    position: absolute;
+    bottom: -15px;
+    height: 3px;
+    border-radius: 2px;
+    background-color: white;
+    transition: left 0.3s ease-out, width 0.3s ease-out;
+  }
+.bigCircle {
+    width: 30%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    transition: transform 0.8s ease-out;
+}
+
+.bigImg {
+    width: 500px;
+    height: 500px;
+    position: absolute;
+    
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.bigImg.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.IconoGrande {
+    width: 500px;
+    height: 500px;
+}
+
