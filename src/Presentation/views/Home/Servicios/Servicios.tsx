@@ -8,8 +8,8 @@ const Servicios = () => {
       {ServiciosEmpresaList.map((cuadro, index) => (
         <div key={index} className={Styles.cuadro_original} >
           <div className={Styles.Icono}>{cuadro.icono}</div>
-<h1 className={Styles.TituloServicio}>{cuadro.titulo}</h1>
-<p className={Styles.TextoServicio}>{cuadro.contenido}</p>
+          <h1 className={Styles.TituloServicio}>{cuadro.titulo}</h1>
+          <p className={Styles.TextoServicio}>{cuadro.contenido}</p>
         </div>
 
       ))}

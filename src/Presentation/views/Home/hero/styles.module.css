@@ -76,7 +76,7 @@
   }
     .botonInformacion {
     background-color:rgb(0 167 225 / var(--tw-text-opacity, 1));
-    
+    height: 50px;
     border-radius: 10;
     position: relative;
     right: 40px;
