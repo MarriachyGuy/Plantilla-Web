@@ -1,10 +1,10 @@
 export const lineas = [
     "Desarrolla tu",
     "Nuevo Sistema",
-    "con STI S.A.C",
+    "con Empresoft Peru",
 ];
 
-// Variantes para animar las letras
+
 export const letterVariants = {
     hidden: { opacity: 0, y: 20 },
     visible: (i: number) => ({

@@ -4,6 +4,7 @@ import CardHome from '@/Presentation/views/Home/CardsHome/CardHome';
 import TabsValores from '@/Presentation/views/Home/TabsValores/Index';
 import PresentacionEmpresa from '../PresentaciónEmpresa/PresentacionEmpresa';
 import SliderCardVert from '../PresentaciónEmpresa/SliderCardVertical/SliderCardVert';
+import Servicios from '../Servicios/Servicios';
 import Styles from './index.module.css'
 
 export function Features() {
@@ -18,7 +19,7 @@ export function Features() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          Transforma la Manera de Trabajar en tu Planta con Soluciones Tecnológicas Integrales S.A.C
+          Transforma la Manera de Trabajar en tu Planta con Empresoft Perú S.A.C
         </motion.h2>
         <motion.p
           className={Styles.pTrabajo}
@@ -46,25 +47,8 @@ export function Features() {
       <div>
         <SliderCardVert />
       </div>
-      <div style={{ textAlign: 'center', marginTop: '2rem' }}>
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-        >
-          <button
-            className={Styles.boton_probar}
-          >
-            Probar Ahora
-          </button>
-          <a
-            href="#"
-            className={Styles.enlacefunciones}
-          >
-            Ver más funciones
-          </a>
-        </motion.div>
+      <div>
+        <Servicios />
       </div>
 
 

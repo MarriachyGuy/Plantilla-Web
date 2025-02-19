@@ -3,7 +3,33 @@ import Image from 'next/image';
 import Style from './index.module.css';
 import { Tecnologias_Lista } from '@/Presentation/Data/TecnologiasEmpresa/TecnologiasLista';
 
+
 const SliderCardVert = () => {
+  const h1Ref = useRef<HTMLHeadingElement | null>(null);
+ 
+
+  useEffect(() => {
+    const observerCallback = (entries: IntersectionObserverEntry[]) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add(Style.animate);
+        } else {
+          entry.target.classList.remove(Style.animate);
+        }
+      });
+    };
+
+    const observerOptions = {
+      threshold: 0.5,
+    };
+
+    const observer = new IntersectionObserver(observerCallback, observerOptions);
+
+    if (h1Ref.current) observer.observe(h1Ref.current);
+    
+
+    
+  }, []);
   const [selectedId, setSelectedId] = useState<number>(1);
   const [background, setBackground] = useState<string>(Tecnologias_Lista[1].background);
   const lineRef = useRef<HTMLSpanElement>(null);
@@ -22,7 +48,7 @@ const SliderCardVert = () => {
   };
 
   useEffect(() => {
-    // Posición inicial de la línea separadora
+   
     const initialSelected = document.querySelector(`.${Style.SliderNavLista}`);
     if (initialSelected && lineRef.current) {
       lineRef.current.style.left = `${(initialSelected as HTMLElement).offsetLeft}px`;
@@ -39,8 +65,9 @@ const SliderCardVert = () => {
     >
       <div className={Style.Contenedor}>
         <div>
+          
           <h1 className={Style.TextoPrincipal}>Aqui trabajamos con altas tecnologias</h1>
-          <p className={Style.Subtextoprincipal}>En Empresoft, nos especializamos en el desarrollo de plataformas web modernas, eficientes y escalables. Para lograrlo, utilizamos un conjunto de tecnologías de vanguardia que garantizan rendimiento, seguridad y una excelente experiencia de usuario.</p>
+          <p ref={h1Ref} className={Style.Subtextoprincipal}>En Empresoft Perú, nos especializamos en el desarrollo de plataformas web modernas, eficientes y escalables. Para lograrlo, utilizamos un conjunto de tecnologías de vanguardia que garantizan rendimiento, seguridad y una excelente experiencia de usuario.</p>
         </div>
         <ul className={Style.SliderNav}>
           {Tecnologias_Lista.map((icon) => (

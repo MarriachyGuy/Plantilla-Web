@@ -6,39 +6,48 @@
     background-repeat: no-repeat;
     background-position: center center;
     overflow: hidden;
+    padding: 0px 10%;
     display: flex;
 }
-.ContenedorPrincipal::before{
+
+.ContenedorPrincipal::before {
     background-color: rgba(0, 0, 0, 0.5);
 }
+
 .Contenedor {
     width: 70%;
     height: 100%;
-    padding: 0px 52px;
+
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
-.TextoPrincipal{
+
+.TextoPrincipal {
     font-size: 44px;
     width: 40ch;
     color: antiquewhite;
     font-family: monospace;
-    text-wrap:nowrap;
+    text-wrap: nowrap;
     overflow: hidden;
     animation: typing 3s steps(20) infinite alternate-reverse;
 }
-@keyframes typing{
-    from{
+
+@keyframes typing {
+    from {
         width: 0ch;
     }
 }
-.Subtextoprincipal{
+
+.Subtextoprincipal {
     font-size: 20px;
     color: antiquewhite;
     width: 700px;
     margin-top: 25px;
     margin-bottom: 45px;
+    opacity: 0; 
+    transform: translateY(20px); 
+    transition: opacity 0.8s ease-out, transform 0.6s ease-out;
 }
 
 
@@ -73,7 +82,8 @@
     border-radius: 2px;
     background-color: white;
     transition: left 0.3s ease-out, width 0.3s ease-out;
-  }
+}
+
 .bigCircle {
     width: 30%;
     height: 100%;
@@ -88,7 +98,6 @@
     width: 500px;
     height: 500px;
     position: absolute;
-    
     opacity: 0;
     transform: translateY(20px);
     transition: opacity 0.5s ease, transform 0.5s ease;
@@ -104,3 +113,41 @@
     height: 500px;
 }
 
+.tracking-in-expand-forward-bottom {
+    animation: tracking-in-expand-forward-bottom 0.4s linear both
+}
+
+@keyframes tracking-in-expand-forward-bottom {
+    0% {
+        letter-spacing: -.2em;
+        transform: translateZ(-700px) translateY(100px);
+        opacity: 0
+    }
+
+    40% {
+        opacity: .6
+    }
+
+    100% {
+        transform: translateZ(0) translateY(0);
+        opacity: 1
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}

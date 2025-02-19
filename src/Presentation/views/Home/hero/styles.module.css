@@ -28,7 +28,7 @@
   }
   
   .titleLine {
-    @apply block text-teal-300;
+    @apply block text-[#566eff];
     display: inline-block
   }
   

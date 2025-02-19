@@ -43,10 +43,10 @@ export function Hero() {
             </div>
 
             <p className={styles.description}>
-              Soluciones Tecnólogicas Integrales S.A.C - Realiza
+             Empresoft Perú S.A.C - Realiza
             </p>
             <p className={styles.description}>
-              La solución integral y personalizable para la gestión de producción, calidad y trazabilidad
+              La solución integral y personalizable para la gestión de producción, calidad y trazabilida para tu futuro proyecto
             </p>
             <div className={styles.cta}>
               <Button className={styles.botonInformacion} variant="solid" size="lg">
