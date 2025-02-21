@@ -1,13 +1,14 @@
 'use client';
 import { motion } from 'framer-motion';
 import CardHome from '@/Presentation/views/Home/CardsHome/CardHome';
-import TabsValores from '@/Presentation/views/Home/TabsValores/Index';
 import PresentacionEmpresa from '../PresentaciónEmpresa/PresentacionEmpresa';
 import SliderCardVert from '../PresentaciónEmpresa/SliderCardVertical/SliderCardVert';
 import Servicios from '../Servicios/Servicios';
 import MotivosEmpresa from '../PorqueElegirnos/MotivosEmpresa';
 import ValoresEmpresa from '../ValoresEmpresa/ValoresEmpresa';
+import ContactaConNosotros from '../Contactanos/ContactaConNosotros';
 import Styles from './index.module.css'
+
 
 export function Features() {
   return (
@@ -52,9 +53,11 @@ export function Features() {
       <div>
         <SliderCardVert />
       </div>
-     
       <div>
         <ValoresEmpresa />
+      </div>
+      <div>
+        <ContactaConNosotros />
       </div>
 
     </section>
