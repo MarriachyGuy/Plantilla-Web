@@ -43,18 +43,16 @@ export function Features() {
       <div>
         <PresentacionEmpresa />
       </div>
-      <div style={{ padding: '4rem 2rem' }}>
-        <TabsValores />
-      </div>
-      <div>
-        <SliderCardVert />
-      </div>
       <div>
         <MotivosEmpresa />
       </div>
       <div>
         <Servicios />
       </div>
+      <div>
+        <SliderCardVert />
+      </div>
+     
       <div>
         <ValoresEmpresa />
       </div>

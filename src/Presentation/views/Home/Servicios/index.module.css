@@ -3,6 +3,7 @@
     height: 460px;
     width: 100%;
     align-items: center;
+    overflow: hidden;
 }
 
 .cuadro_original {
