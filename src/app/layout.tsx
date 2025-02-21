@@ -5,7 +5,7 @@ import { Inter } from 'next/font/google'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'STI S.A.C',
+  title: 'Empresoft Perú S.A.C',
   description: 'La solución integral para la gestión de producción, calidad y trazabilidad en plantas de alimentos',
 }
 

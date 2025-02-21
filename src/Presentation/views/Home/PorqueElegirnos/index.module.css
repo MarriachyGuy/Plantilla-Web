@@ -1,0 +1,54 @@
+.CuadroPrincipal {
+    width: 100%;
+    padding: 2% 0px;
+    display: flex;
+    height: 250px;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.CuadroTexto {
+    width: 100%;
+
+    padding: 0px 10%;
+}
+
+.SubTitutoPrincipal {
+    font-size: 40px;
+    color: #566eff
+}
+
+.SubTituloSecundario {
+    opacity: 0;
+    display: inline-block;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 2px solid transparent;
+    width: 0;
+    transition: opacity 0.5s ease-in-out;
+    color: #345483
+}
+
+.SubTituloSecundario.active {
+    opacity: 1;
+    font-size: 40px;
+    width: 100%;
+    animation: typing 2s steps(20, end) forwards, blink 0.7s step-end infinite;
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes blink {
+    50% {
+        border-color: black;
+    }
+}

@@ -5,6 +5,8 @@ import TabsValores from '@/Presentation/views/Home/TabsValores/Index';
 import PresentacionEmpresa from '../PresentaciónEmpresa/PresentacionEmpresa';
 import SliderCardVert from '../PresentaciónEmpresa/SliderCardVertical/SliderCardVert';
 import Servicios from '../Servicios/Servicios';
+import MotivosEmpresa from '../PorqueElegirnos/MotivosEmpresa';
+import ValoresEmpresa from '../ValoresEmpresa/ValoresEmpresa';
 import Styles from './index.module.css'
 
 export function Features() {
@@ -48,9 +50,14 @@ export function Features() {
         <SliderCardVert />
       </div>
       <div>
+        <MotivosEmpresa />
+      </div>
+      <div>
         <Servicios />
       </div>
-
+      <div>
+        <ValoresEmpresa />
+      </div>
 
     </section>
   );
